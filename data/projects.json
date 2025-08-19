@@ -1,0 +1,121 @@
+[
+  {
+    "id": "1",
+    "name": "E-Commerce Platform",
+    "slug": "ecommerce-platform",
+    "year": "2024",
+    "summary": "Full-stack e-commerce solution with 3D product visualization",
+    "longDescription": "A modern e-commerce platform built with Next.js, featuring 3D product previews, real-time inventory management, and seamless payment integration. The platform includes advanced search, personalized recommendations, and a responsive admin dashboard.",
+    "tags": ["Next.js", "Three.js", "Stripe", "PostgreSQL", "Tailwind"],
+    "cover": "/images/projects/ecommerce-cover.jpg",
+    "gallery": [
+      "/images/projects/ecommerce-1.jpg",
+      "/images/projects/ecommerce-2.jpg",
+      "/images/projects/ecommerce-3.jpg"
+    ],
+    "repoUrl": "https://github.com/username/ecommerce-platform",
+    "liveUrl": "https://ecommerce-demo.com",
+    "model": "/models/ecommerce.glb",
+    "role": "Full Stack Developer",
+    "duration": "6 months",
+    "teamSize": 4
+  },
+  {
+    "id": "2",
+    "name": "AI Chat Application",
+    "slug": "ai-chat-app",
+    "year": "2024",
+    "summary": "Real-time AI-powered chat application with voice recognition",
+    "longDescription": "An intelligent chat application that leverages OpenAI's GPT models for natural conversations. Features include voice-to-text, sentiment analysis, multi-language support, and a beautiful chat interface with real-time updates.",
+    "tags": ["React", "Node.js", "OpenAI", "WebRTC", "Socket.io"],
+    "cover": "/images/projects/ai-chat-cover.jpg",
+    "gallery": [
+      "/images/projects/ai-chat-1.jpg",
+      "/images/projects/ai-chat-2.jpg"
+    ],
+    "repoUrl": "https://github.com/username/ai-chat-app",
+    "liveUrl": "https://ai-chat-demo.com",
+    "role": "Frontend Developer",
+    "duration": "4 months",
+    "teamSize": 3
+  },
+  {
+    "id": "3",
+    "name": "Portfolio Website",
+    "slug": "portfolio-website",
+    "year": "2024",
+    "summary": "Interactive 3D portfolio with immersive experiences",
+    "longDescription": "A cutting-edge portfolio website showcasing creative work through interactive 3D elements, smooth animations, and engaging user experiences. Built with modern web technologies and optimized for performance.",
+    "tags": ["Next.js", "Three.js", "Framer Motion", "Tailwind", "TypeScript"],
+    "cover": "/images/projects/portfolio-cover.jpg",
+    "gallery": [
+      "/images/projects/portfolio-1.jpg",
+      "/images/projects/portfolio-2.jpg"
+    ],
+    "repoUrl": "https://github.com/username/portfolio",
+    "liveUrl": "https://portfolio-demo.com",
+    "model": "/models/hero.glb",
+    "role": "Full Stack Developer",
+    "duration": "3 months",
+    "teamSize": 1
+  },
+  {
+    "id": "4",
+    "name": "Mobile Fitness App",
+    "slug": "fitness-app",
+    "year": "2023",
+    "summary": "Cross-platform fitness tracking application",
+    "longDescription": "A comprehensive fitness application built with React Native that tracks workouts, nutrition, and progress. Features include personalized workout plans, social sharing, and integration with wearable devices.",
+    "tags": ["React Native", "Firebase", "Redux", "TypeScript", "Expo"],
+    "cover": "/images/projects/fitness-cover.jpg",
+    "gallery": [
+      "/images/projects/fitness-1.jpg",
+      "/images/projects/fitness-2.jpg",
+      "/images/projects/fitness-3.jpg"
+    ],
+    "repoUrl": "https://github.com/username/fitness-app",
+    "liveUrl": "https://fitness-app-demo.com",
+    "role": "Mobile Developer",
+    "duration": "8 months",
+    "teamSize": 5
+  },
+  {
+    "id": "5",
+    "name": "Data Visualization Dashboard",
+    "slug": "data-dashboard",
+    "year": "2023",
+    "summary": "Interactive dashboard for business analytics",
+    "longDescription": "A powerful data visualization dashboard that transforms complex business data into actionable insights. Features real-time updates, interactive charts, and customizable widgets for different business metrics.",
+    "tags": ["Vue.js", "D3.js", "Python", "FastAPI", "PostgreSQL"],
+    "cover": "/images/projects/dashboard-cover.jpg",
+    "gallery": [
+      "/images/projects/dashboard-1.jpg",
+      "/images/projects/dashboard-2.jpg"
+    ],
+    "repoUrl": "https://github.com/username/data-dashboard",
+    "liveUrl": "https://dashboard-demo.com",
+    "role": "Frontend Developer",
+    "duration": "5 months",
+    "teamSize": 4
+  },
+  {
+    "id": "6",
+    "name": "3D Game Engine",
+    "slug": "3d-game-engine",
+    "year": "2023",
+    "summary": "Custom 3D game engine with physics simulation",
+    "longDescription": "A lightweight 3D game engine built from scratch using WebGL and Three.js. Features include physics simulation, particle systems, audio management, and a scene editor for game development.",
+    "tags": ["WebGL", "Three.js", "Cannon.js", "Web Audio API", "TypeScript"],
+    "cover": "/images/projects/game-engine-cover.jpg",
+    "gallery": [
+      "/images/projects/game-engine-1.jpg",
+      "/images/projects/game-engine-2.jpg"
+    ],
+    "repoUrl": "https://github.com/username/3d-game-engine",
+    "liveUrl": "https://game-engine-demo.com",
+    "model": "/models/game-engine.glb",
+    "role": "Graphics Developer",
+    "duration": "10 months",
+    "teamSize": 2
+  }
+]

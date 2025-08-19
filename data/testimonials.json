@@ -1,0 +1,52 @@
+[
+  {
+    "id": "1",
+    "name": "Sarah Johnson",
+    "role": "Product Manager",
+    "company": "TechCorp Solutions",
+    "quote": "Working with this developer was an absolute pleasure. They delivered our e-commerce platform ahead of schedule with exceptional quality. The 3D product visualization feature exceeded our expectations and has significantly improved user engagement.",
+    "avatar": "/images/testimonials/sarah.jpg",
+    "rating": 5,
+    "project": "E-Commerce Platform"
+  },
+  {
+    "id": "2",
+    "name": "Michael Chen",
+    "role": "CTO",
+    "company": "InnovateLabs",
+    "quote": "This developer's expertise in Three.js and modern web technologies is outstanding. They transformed our complex requirements into a beautiful, performant 3D web application that our users love. Highly recommended!",
+    "avatar": "/images/testimonials/michael.jpg",
+    "rating": 5,
+    "project": "3D Web Application"
+  },
+  {
+    "id": "3",
+    "name": "Emily Rodriguez",
+    "role": "Founder",
+    "company": "StartupHub",
+    "quote": "When we needed to build our MVP quickly, this developer was the perfect choice. They understood our vision, provided valuable technical insights, and delivered a solid foundation that we could build upon. Great communication throughout the process.",
+    "avatar": "/images/testimonials/emily.jpg",
+    "rating": 5,
+    "project": "Startup MVP"
+  },
+  {
+    "id": "4",
+    "name": "David Kim",
+    "role": "Creative Director",
+    "company": "Digital Agency XYZ",
+    "quote": "Working with this developer on our portfolio website was fantastic. They brought our creative vision to life with smooth animations and interactive elements. The attention to detail and performance optimization was impressive.",
+    "avatar": "/images/testimonials/david.jpg",
+    "rating": 5,
+    "project": "Portfolio Website"
+  },
+  {
+    "id": "5",
+    "name": "Lisa Thompson",
+    "role": "Marketing Director",
+    "company": "DataViz Inc",
+    "quote": "The data visualization dashboard this developer created for us is incredible. It's not only beautiful but also highly functional. Our team can now make data-driven decisions much more effectively. Excellent work!",
+    "avatar": "/images/testimonials/lisa.jpg",
+    "rating": 5,
+    "project": "Data Dashboard"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Home",
+    "href": "/",
+    "description": "Welcome to my portfolio"
+  },
+  {
+    "label": "Work",
+    "href": "/work",
+    "description": "View my projects and case studies"
+  },
+  {
+    "label": "About",
+    "href": "/about",
+    "description": "Learn more about my experience and skills"
+  },
+  {
+    "label": "Contact",
+    "href": "/contact",
+    "description": "Get in touch for collaboration"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "company": "TechCorp Solutions",
+    "role": "Senior Full Stack Developer",
+    "period": "2023 - Present",
+    "location": "San Francisco, CA",
+    "description": "Leading development of enterprise web applications and mentoring junior developers",
+    "bullets": [
+      "Architected and developed scalable web applications using Next.js, React, and Node.js",
+      "Led a team of 5 developers in building a customer relationship management system",
+      "Implemented CI/CD pipelines and automated testing, reducing deployment time by 60%",
+      "Mentored junior developers and conducted code reviews to maintain code quality",
+      "Collaborated with product managers to define technical requirements and project timelines"
+    ],
+    "technologies": ["Next.js", "React", "Node.js", "TypeScript", "PostgreSQL", "AWS", "Docker"]
+  },
+  {
+    "id": "2",
+    "company": "InnovateLabs",
+    "role": "Frontend Developer",
+    "period": "2021 - 2023",
+    "location": "Austin, TX",
+    "description": "Specialized in creating interactive user interfaces and 3D web experiences",
+    "bullets": [
+      "Developed interactive 3D web applications using Three.js and WebGL",
+      "Built responsive and accessible user interfaces with React and Tailwind CSS",
+      "Optimized application performance, achieving 95+ Lighthouse scores",
+      "Collaborated with designers to implement pixel-perfect UI components",
+      "Contributed to open-source projects and shared knowledge with the team"
+    ],
+    "technologies": ["React", "Three.js", "WebGL", "TypeScript", "Tailwind CSS", "Framer Motion"]
+  },
+  {
+    "id": "3",
+    "company": "StartupHub",
+    "role": "Full Stack Developer",
+    "period": "2020 - 2021",
+    "location": "Remote",
+    "description": "Built MVP applications and helped scale early-stage startups",
+    "bullets": [
+      "Developed minimum viable products for 3 different startup companies",
+      "Built RESTful APIs and integrated third-party services",
+      "Implemented user authentication and authorization systems",
+      "Created responsive web applications with modern frontend frameworks",
+      "Worked closely with founders to iterate on product features"
+    ],
+    "technologies": ["React", "Node.js", "Express", "MongoDB", "Firebase", "Heroku"]
+  },
+  {
+    "id": "4",
+    "company": "Digital Agency XYZ",
+    "role": "Junior Developer",
+    "period": "2019 - 2020",
+    "location": "New York, NY",
+    "description": "Started career building websites and learning modern web technologies",
+    "bullets": [
+      "Built responsive websites for various clients using HTML, CSS, and JavaScript",
+      "Learned modern frontend frameworks and development tools",
+      "Collaborated with designers to implement website designs",
+      "Maintained and updated existing client websites",
+      "Participated in code reviews and team meetings"
+    ],
+    "technologies": ["HTML", "CSS", "JavaScript", "jQuery", "WordPress", "Git"]
+  }
+]
